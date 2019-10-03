@@ -17,3 +17,7 @@ An example of an organisation that has done this migrating is [EEA](https://eea.
 * [step by step](https://john.albin.net/git/convert-subversion-to-git)
 * [git-svn tools](https://help.github.com/en/articles/source-code-migration-tools#importing-from-subversion)
 * [github importer](https://help.github.com/en/articles/importing-a-repository-with-github-importer)
+
+## Example svn import
+
+* [http://svn.code.sf.net/p/codeblocks/code/trunk/](http://svn.code.sf.net/p/codeblocks/code/trunk/)
