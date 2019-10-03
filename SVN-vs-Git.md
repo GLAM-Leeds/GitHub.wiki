@@ -13,6 +13,7 @@ An example of an organisation that has done this migrating is [EEA](https://eea.
 
 ### Tools
 
+* [tutorial on svn to github](https://www.journaldev.com/10618/svn-to-git-migration-complete-tutorial)
 * [step by step](https://john.albin.net/git/convert-subversion-to-git)
 * [git-svn tools](https://help.github.com/en/articles/source-code-migration-tools#importing-from-subversion)
 * [github importer](https://help.github.com/en/articles/importing-a-repository-with-github-importer)
