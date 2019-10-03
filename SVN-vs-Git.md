@@ -13,10 +13,10 @@ An example of an organisation that has done this migrating is [EEA](https://eea.
 
 ### Tools
 
-* [In depth guide to importing](https://www.atlassian.com/git/tutorials/migrating-overview)
 * [step by step](https://john.albin.net/git/convert-subversion-to-git)
 * [git-svn tools](https://help.github.com/en/articles/source-code-migration-tools#importing-from-subversion)
 * [github importer](https://help.github.com/en/articles/importing-a-repository-with-github-importer)
+* [In depth guide to importing to bitbucket](https://www.atlassian.com/git/tutorials/migrating-overview) *the intial steps in converting to git may be useful*
 
 ## Example svn import
 
