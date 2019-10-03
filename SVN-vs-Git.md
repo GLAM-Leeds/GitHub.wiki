@@ -20,4 +20,6 @@ An example of an organisation that has done this migrating is [EEA](https://eea.
 
 ## Example svn import
 
+As small svn repo to import
+
 * [http://svn.code.sf.net/p/codeblocks/code/trunk/](http://svn.code.sf.net/p/codeblocks/code/trunk/)
